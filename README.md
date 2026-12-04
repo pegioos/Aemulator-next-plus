@@ -2,7 +2,7 @@
 
 A fork of [AEmulator](https://github.com/uxazu/AEmulator) that adds a ROM catalog, boot logs, chat, model spoofing, kernel selection, and screen controls.
 
-> **Status: early testing.** This fork is still being tested. **There are no releases yet, and the source code is not released yet.** This repository is for testing and development only. Expect bugs.
+> **Status: early testing.** This fork is still being tested. **Theres 1 release, and the source code is not released yet.** This repository is for testing and development only. Expect bugs.
 
 ## License
 
